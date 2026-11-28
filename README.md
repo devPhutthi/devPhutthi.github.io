@@ -1,2 +1,2 @@
 Helloooooooooooo
-[Profile.md](https://devphutthi.github.io/Profile)
+[Profile](./Profile)
