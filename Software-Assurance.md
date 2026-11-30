@@ -1,4 +1,4 @@
-# Software Assurance (SwA)
+# Software-Assurance (SwA)
 
 ## 1. นิยามตาม CISSP Glossary (ISC2)
 > "The level of confidence that software is free from vulnerabilities either intentionally designed into the software or accidentally inserted at any time during its lifecycle and that it functions in the intended manner."
