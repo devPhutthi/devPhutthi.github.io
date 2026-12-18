@@ -1,1 +1,1 @@
-![](images/merry christmas.png)
+![Merry Christmas](images/merry%20christmas.png)
