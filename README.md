@@ -5,5 +5,5 @@
 | :--- | :--- | :--- |
 | **My Profile** | แนะนำตัวและข้อมูลการศึกษา | [เปิดดู Profile](./Profile) |
 | **Keywords** | บทความเรื่อง *Quantitative* | [เปิดดู Keywords](./Quantitative) |
-| **Merry Chirstmas** | Merry Chirstmas | [เปิดดู Merry Chirstmas](./Steg) |
+| **Merry Chirstmas** | Merry Chirstmas | [เปิดดู Merry Chirstmas](./Steg.md) |
 | **Homework hash** | Integrity Checking in Linux | [เปิดดู Homework hash](./Homework18d) |
