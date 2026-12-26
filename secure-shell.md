@@ -18,7 +18,9 @@ ssh user@192.168.x.x -p 2222
 
 ## Add Users
 
-![adduser](./assets/users-add.png)
+![adduser](./images/assets/users-add1.png)
+
+
 
 
 
@@ -26,43 +28,43 @@ ssh user@192.168.x.x -p 2222
 
 **WSL**  
 
-![who](./assets/Screenshot%202026-12-26%20101920.png)  
+![who](./images/assets/WSL.png)  
 
 
 
 **cent-OS**  
 
-![who](./assets/4dba2988-f0d0-41c6-a0b4-167b686a43f9.jpg)  
+![who](./images/assets/cent-OS.jpg)  
 
 
 
 **Easy ssh**  
 
-![who](./assets/957926029\_1111481945244165\_6092965718651865666\_n.jpg)  
+![who](./images/assets/Easy%20ssh.jpg)  
 
 
 
 **Termius**  
 
-![who](./assets/957154186\_2902905146747163\_6398918732128553333\_n.jpg)  
+![who](./images/assets/Termius.jpg)  
 
 
 
 ## ssh from android application (Termius)
 
-![ssh-android](./assets/ssh-androi.png)
+![ssh-android](./images/assets/ssh%20from%20android.png)
 
 
 
 ## ssh from IOS application (Easy ssh)
 
-![ssh-ios](./assets/ssh-ios.jpg)
+![ssh-ios](./images/assets/ssh%20from%20IOS.jpg)
 
 
 
 ## ssh from cent-OS
 
-![ssh-ios](./assets/ssh-cent.png)
+![ssh-ios](./images/assets/ssh%20from%20cent-OS.png)
 
 
 
